@@ -1,6 +1,6 @@
 # Factory software (v0, la factory actuelle)
 
-Ce qu'elle produit : une fonctionnalité livrée (back + front + tests), à partir d'une user story.
+Ce qu'elle produit : une fonctionnalité livrée (back + front + tests), à partir d'une user story. L'architecture du code produit est décrite dans [`../architecture/`](../architecture/README.md).
 
 Source : la page d'onboarding d'une équipe qui travaille avec cette factory ([lien](https://claude.ai/artifact/LYd9njcUY1s5opGbHZzmCW)). Cette note la décrit de façon générique, sans le métier du projet.
 

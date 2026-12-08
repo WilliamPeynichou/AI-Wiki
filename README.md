@@ -8,7 +8,7 @@ Mon wiki IA : skills Claude, plans, recherches et idées.
 | [`Plan/`](Plan) | Plans de projets et de fonctionnalités. |
 | [`Research/`](Research) | Notes de recherche et veille. |
 | [`Idea/`](Idea) | Idées en vrac. |
-| [`Harness_Idea/`](Harness_Idea) | Idées autour des harness d'agents (REPL, boucles, mémoire, évaluation). |
+| [`Harness_Idea/`](Harness_Idea) | Idées autour des harness d'agents : la [factory](Harness_Idea/factory/README.md) et l'[architecture](Harness_Idea/architecture/README.md) du code qu'elle produit. |
 
 ## Skills
 

@@ -6,7 +6,7 @@ Une **factory** est une chaîne de production pilotée par des agents : une dema
 
 - **Le harness ne contient pas une factory unique.** La factory est un objet : le harness en connaît plusieurs, et chacune peut être instanciée plusieurs fois et appelée.
 - **Une factory par type de production.** Livrer du software, du web ou de la data visualisation ne demande ni les mêmes étapes, ni les mêmes vérifications.
-- **On part de la factory actuelle** (software) : [`software-factory.md`](software-factory.md). Les autres factories viendront ensuite.
+- **On part de la factory actuelle** (software) : [`software-factory.md`](software-factory.md). L'architecture du code qu'elle produit est décrite dans [`../architecture/`](../architecture/README.md). Les autres factories viendront ensuite.
 
 ## Esquisse : définition, instance, harness
 
