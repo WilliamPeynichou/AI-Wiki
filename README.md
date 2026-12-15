@@ -15,6 +15,7 @@ Mon wiki IA : skills Claude, plans, recherches et idées.
 | Thème | Skill | À quoi il sert |
 |---|---|---|
 | Design | [`front-anti-slop-ia`](Skill/design/front-anti-slop-ia/SKILL.md) | Toute création ou refonte de front : interdit les 20 signes du design « slop IA » (flèches, fonds crème, halos flous, chiffres inventés…), propose une alternative pour chacun et audite le code avec un script `grep` avant livraison. |
+| Architecture | [`slice-factory`](Skill/architecture/slice-factory/SKILL.md) | Concevoir ou implémenter une fonctionnalité en bounded contexts, vertical slices et DCB : contrat d'abord, red/green, vérification indépendante, rapport de preuve. Tiré de [`Harness_Idea/`](Harness_Idea). |
 
 ### Installer un skill
 
